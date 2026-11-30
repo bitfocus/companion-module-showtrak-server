@@ -4,7 +4,7 @@ Control and monitor a [ShowTrak](https://showtrak.co.uk) Server from Bitfocus
 Companion, over the server's WebSocket control API.
 
 Wake clients, run scripts, trigger integrated events, switch Show/Edit mode and
-watch live client status on your Stream Deck — targeting a single client, a
+watch live client status on your Stream Deck - targeting a single client, a
 group, a tag, or everything at once.
 
 ## Requirements
@@ -20,12 +20,12 @@ On the machine running ShowTrak Server:
 
 1. Click the **gear icon** in the top navbar to open **Settings**.
 2. Choose **SDK / Integration API** in the category list on the left.
-3. Check that **SDK Control API** is switched on. It is on by default — if it is
+3. Check that **SDK Control API** is switched on. It is on by default - if it is
    off, Companion's connection is refused with `SDK API is disabled`.
 4. Copy the **SDK API Key** value. It is a 48-character hex string, generated
    automatically the first time the server boots.
 
-There is no copy button — select the field contents and copy them manually. The
+There is no copy button - select the field contents and copy them manually. The
 key is shown in plain text, so treat that screen as sensitive.
 
 > Changing the key revokes every existing integration. If you ever need to roll
@@ -34,7 +34,7 @@ key is shown in plain text, so treat that screen as sensitive.
 ### 2. Find the server's address
 
 The server listens on port **3000** by default, and the control API shares that
-port with the Web UI — so if you can reach the Web UI, the port is right. The
+port with the Web UI - so if you can reach the Web UI, the port is right. The
 port is not configurable.
 
 The **Remote Access** section at the bottom of Settings lists the addresses the
@@ -47,7 +47,7 @@ In Companion, go to **Connections → Add connection**, search for
 
 | Field                     | Value                                                      |
 | ------------------------- | ---------------------------------------------------------- |
-| **Target IP or Hostname** | The server's address — IP, hostname, `.local` name or IPv6 |
+| **Target IP or Hostname** | The server's address - IP, hostname, `.local` name or IPv6 |
 | **Target Port**           | `3000` unless you know otherwise                           |
 | **SDK API Key**           | The key you copied in step 1                               |
 
@@ -61,16 +61,16 @@ configuration.
 | -------------------------------------------- | --------------------------------------------------------------------------------------- |
 | Status: **Bad configuration**                | The address or API key is blank.                                                        |
 | Connection log: `Unauthorized`               | The API key does not match the server's.                                                |
-| Connection log: `SDK API key not configured` | The server's key field is empty — reopen Settings and let it regenerate.                |
+| Connection log: `SDK API key not configured` | The server's key field is empty - reopen Settings and let it regenerate.                |
 | Connection log: `SDK API is disabled`        | Turn **SDK Control API** back on in the server's settings.                              |
 | Connects, but buttons do nothing             | The `slug` is wrong or empty. Check it against the slug shown in the server's settings. |
-| Tile stays grey                              | No client matches that slug yet — the tile greys out when the slug resolves to nothing. |
+| Tile stays grey                              | No client matches that slug yet - the tile greys out when the slug resolves to nothing. |
 
 Actions are addressed by **slug**, never by internal UUID.
 
 ## Documentation
 
-[HELP.md](./companion/HELP.md) is the full reference — every action, feedback,
+[HELP.md](./companion/HELP.md) is the full reference - every action, feedback,
 variable and preset, plus notes on the confirm gate and the desktop-only modal
 actions. It is also what Companion shows in the module's help panel.
 
@@ -84,4 +84,4 @@ While developing the module, by using `yarn dev` the compiler will be run in wat
 
 The control API client itself lives in the separate
 [@showtrak/server-sdk](https://www.npmjs.com/package/@showtrak/server-sdk)
-package — protocol changes belong there, not in this module.
+package - protocol changes belong there, not in this module.

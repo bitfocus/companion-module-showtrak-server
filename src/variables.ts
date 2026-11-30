@@ -8,7 +8,7 @@ import { TelemetryVariablesEnabled } from './config.js'
 //   client_<slug>_status / client_<slug>_label
 //   group_<slug>_status  / group_<slug>_label
 //   tag_<slug>_status    / tag_<slug>_label
-// For clients, "entity" means any addressable target — real clients, monitoring
+// For clients, "entity" means any addressable target - real clients, monitoring
 // targets, dummy clients and FreeKiosk terminals all share one slug namespace
 // and are surfaced through the SDK client list, so they all get status/label
 // vars and feed the summary counts. The `client_` prefix is kept for every such
@@ -61,7 +61,7 @@ const TYPE_LABELS: Record<string, string> = {
  * An unrecognised type is title-cased from the wire value rather than falling
  * back to "Client". A server newer than this module will push entity types it
  * has never heard of, and labelling a kiosk or whatever comes next as a Client
- * is wrong, where "Freekiosk" is merely unpolished — and it still tells the
+ * is wrong, where "Freekiosk" is merely unpolished - and it still tells the
  * operator what they are looking at.
  */
 function typeLabel(type: string): string {

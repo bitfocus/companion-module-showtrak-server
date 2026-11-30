@@ -34,7 +34,7 @@ export function GetConfigFields(): SomeCompanionConfigField[] {
 		},
 		{
 			// No regex: the address may be an IPv4 literal, a hostname (including
-			// mDNS names like `showtrak.local`) or an IPv6 literal — the SDK builds a
+			// mDNS names like `showtrak.local`) or an IPv6 literal - the SDK builds a
 			// plain `http://<host>:<port>` URL, which accepts all three.
 			type: 'textinput',
 			id: 'host',

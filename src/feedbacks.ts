@@ -141,7 +141,7 @@ export function UpdateFeedbacks(self: ModuleInstance): void {
 				return { bgcolor: rgb(status), text: slug }
 			},
 		},
-		// All Tile: aggregate status across every client. No slug — it always
+		// All Tile: aggregate status across every client. No slug - it always
 		// targets the whole workspace.
 		all_status: {
 			name: 'All Clients Tile (status colour)',

@@ -433,7 +433,7 @@ function buildUtils(presets: Presets, label: string): void {
 	])
 
 	// --- Modals --------------------------------------------------------------
-	// Desktop app only — the pairing for the per-client "Open" button.
+	// Desktop app only - the pairing for the per-client "Open" button.
 	button(
 		presets,
 		'modal_close_all',
@@ -447,7 +447,7 @@ function buildUtils(presets: Presets, label: string): void {
 	button(presets, 'save_show', 'Save show', 'Save\nShow', [{ actionId: 'save_show', options: {} }], GREEN)
 
 	// --- Shutdown ------------------------------------------------------------
-	// RED, and confirm-armed by default — these close the server, not a client.
+	// RED, and confirm-armed by default - these close the server, not a client.
 	button(
 		presets,
 		'shutdown_server',

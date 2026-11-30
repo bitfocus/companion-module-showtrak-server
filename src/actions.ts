@@ -59,7 +59,7 @@ export type ActionsSchema = {
 }
 
 // useVariables enables expression mode on the field, so a slug can also come from
-// a (button-local or global) variable — which is how the tile presets let you
+// a (button-local or global) variable - which is how the tile presets let you
 // enter the slug just once. A literal slug still works unchanged.
 const slug = { id: 'slug', type: 'textinput', label: 'Slug', default: '', useVariables: true } as const
 const scriptSlug = {

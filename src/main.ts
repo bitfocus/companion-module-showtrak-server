@@ -47,7 +47,7 @@ export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 
 	// Actions currently armed for a confirm press. Keyed by `controlId:actionId`
 	// (not controlId alone) so two confirmable actions on the same button arm and
-	// fire independently — otherwise the first action's arming would satisfy the
+	// fire independently - otherwise the first action's arming would satisfy the
 	// second action's gate within the same press. Each entry holds the auto-timeout
 	// that disarms it after ~5s.
 	readonly confirmPending = new Map<string, ReturnType<typeof setTimeout>>()
@@ -216,7 +216,7 @@ export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 	 * `pending_confirm` feedback recolours the button) and the second press within
 	 * the window actually executes.
 	 *
-	 * `key` is `controlId:actionId` — see `confirmPending`.
+	 * `key` is `controlId:actionId` - see `confirmPending`.
 	 */
 	async runConfirmable(key: string, confirm: boolean, exec: () => Promise<CommandResult>): Promise<void> {
 		if (!confirm) {
